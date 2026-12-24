@@ -1,0 +1,5 @@
+{
+  "required": true, "package": "dev.coha.mixin", "compatibilityLevel":"JAVA_21",
+  "client":["ResolverMixin","GeneratorAccess","ContextAccess","GuiAccess"], "injectors":{"defaultRequire":1}
+}
+
